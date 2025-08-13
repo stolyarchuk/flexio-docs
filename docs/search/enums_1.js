@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['flexio_5faffinity_5ftype_2125',['flexio_affinity_type',['../group__FlexioSDKHost.html#gace7bb8315fc9905424ce47427ac1abfb',1,'flexio.h']]],
+  ['flexio_5fcmdq_5fstate_2126',['flexio_cmdq_state',['../group__FlexioSDKHost.html#gaf81fa85cd46f83931a2663cf1f5fe076',1,'flexio.h']]],
+  ['flexio_5fcq_5fperiod_5fmode_2127',['flexio_cq_period_mode',['../group__FlexioSDKHost.html#ga6a685d4a17a526e138ec308d4ebd7b76',1,'flexio.h']]],
+  ['flexio_5fcqe_5fcomp_5fformat_2128',['flexio_cqe_comp_format',['../group__FlexioSDKHost.html#ga162f0ce30739964c92b7e1bc12e6f0f9',1,'flexio.h']]],
+  ['flexio_5fcqe_5fcomp_5ftype_2129',['flexio_cqe_comp_type',['../group__FlexioSDKHost.html#gafff72d504993dee31f4b32486f1b084a',1,'flexio.h']]],
+  ['flexio_5fctrl_5fseg_2130',['flexio_ctrl_seg',['../group__FlexioSDKDevQueueAccess.html#ga8709bb611e6be4adb2033e42938070e1',1,'flexio_dev_queue_access.h']]],
+  ['flexio_5fdev_5fcc_5fdb_5fnext_5fact_2131',['flexio_dev_cc_db_next_act',['../group__FlexioSDKDevQueueAccess.html#gadebb82260d11a5e0c0143f11407336f9',1,'flexio_dev_queue_access.h']]],
+  ['flexio_5fdev_5ferrors_2132',['flexio_dev_errors',['../group__FlexioSDKDevErr.html#ga98d2e8ab28a6707a916d4b633eb2b13b',1,'flexio_dev_err.h']]],
+  ['flexio_5fdev_5fnic_5fcounter_5fids_2133',['flexio_dev_nic_counter_ids',['../group__FlexioSDKDev.html#gae6f3526591cc87024b99ce05c4c4f852',1,'flexio_dev.h']]],
+  ['flexio_5fdev_5fstatus_5ft_2134',['flexio_dev_status_t',['../group__FlexioSDKDev.html#gacff622cdb6c7b894d8eda4159e4c3139',1,'flexio_dev.h']]],
+  ['flexio_5fdev_5fwqe_5feth_5fseg_5fcs_5fswp_5fflags_5ft_2135',['flexio_dev_wqe_eth_seg_cs_swp_flags_t',['../group__FlexIODevQueueTypes.html#gaf7597a789f13531c3d4c2e116d0284c8',1,'flexio_dev_queue_types.h']]],
+  ['flexio_5fhw_5fmodel_5fid_2136',['flexio_hw_model_id',['../group__FlexioSDKHost.html#ga855b1998ef5a553b7f7cfa93b137dea4',1,'flexio.h']]],
+  ['flexio_5flog_5flvl_2137',['flexio_log_lvl',['../group__FlexioSDKHost.html#ga2cece087e784ffcfd0394c0a6d66bfde',1,'flexio.h']]],
+  ['flexio_5fmemtype_2138',['flexio_memtype',['../group__FlexioSDKHost.html#gaf9b960075ae852773d8976aaa526be97',1,'flexio.h']]],
+  ['flexio_5fmsg_5fdev_5fsync_5fmode_2139',['flexio_msg_dev_sync_mode',['../group__FlexioSDKHost.html#ga4d16e13c38fcd833a602bbcc66222f4f',1,'flexio.h']]],
+  ['flexio_5fmsg_5ftransport_2140',['flexio_msg_transport',['../group__FlexioSDKHost.html#ga8ed02b8212525b990fd8c0e3b1e5d9bb',1,'flexio.h']]],
+  ['flexio_5fqp_5fop_5ftypes_2141',['flexio_qp_op_types',['../group__FlexioSDKHost.html#ga22bbff0e342ddbbad8b7b040199579ae',1,'flexio.h']]],
+  ['flexio_5fqp_5fqpc_5fmtu_2142',['flexio_qp_qpc_mtu',['../group__FlexioSDKHost.html#ga7de0b3bd713c3995cc2af80e9c3b1584',1,'flexio.h']]],
+  ['flexio_5fqp_5fstate_2143',['flexio_qp_state',['../group__FlexioSDKHost.html#gab65cf2135a4c837223317214d2b4dcc4',1,'flexio.h']]],
+  ['flexio_5fqp_5ftransport_5ftype_2144',['flexio_qp_transport_type',['../group__FlexioSDKHost.html#ga34b3ec8643af36dec8466d1c83aabb03',1,'flexio.h']]],
+  ['flexio_5fstatus_2145',['flexio_status',['../group__FlexioSDKHost.html#ga8a479c7079f33413f17a615dd4913b6f',1,'flexio.h']]],
+  ['flexio_5fwindow_5fentity_2146',['flexio_window_entity',['../group__FlexioSDKDev.html#ga4feba21f0c0acafece4fd8e905e3144b',1,'flexio_dev.h']]],
+  ['flexio_5fwq_5fend_5fpad_5fmode_2147',['flexio_wq_end_pad_mode',['../group__FlexioSDKHost.html#ga1c1124bb2a2de6653c811723ae37aad0',1,'flexio.h']]],
+  ['flexio_5fwq_5ftype_2148',['flexio_wq_type',['../group__FlexioSDKHost.html#ga43042c1f4f030b848bc3834a1e99cce6',1,'flexio.h']]]
+];

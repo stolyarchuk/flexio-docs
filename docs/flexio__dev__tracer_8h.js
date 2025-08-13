@@ -1,0 +1,28 @@
+var flexio__dev__tracer_8h =
+[
+    [ "TRACE_SWAP_BUFFERS", "group__FlexioSDKDevTraces.html#gad543d7536201362efb656f6894f34371", null ],
+    [ "TRACER_CHECK_LOGING_LEVEL", "group__FlexioSDKDevTraces.html#ga793941ba254ffb5e1ff7789d4d6b6569", null ],
+    [ "TRACER_CHECK_SWAP_BUFFER", "group__FlexioSDKDevTraces.html#gabbf3b497dfa98620bd8cf49df68afbff", null ],
+    [ "__attribute__", "group__FlexioSDKDevTraces.html#ga1cbad770e555059776456446a16df5bf", null ],
+    [ "flexio_dev_trace_0", "group__FlexioSDKDevTraces.html#ga2a81656ba158154a1337c9fbdd141791", null ],
+    [ "flexio_dev_trace_1", "group__FlexioSDKDevTraces.html#ga4e469ad0b0139f4a83f0c0ec867ca6bb", null ],
+    [ "flexio_dev_trace_2", "group__FlexioSDKDevTraces.html#ga050ed9eab0f270fd8d084433333489f2", null ],
+    [ "flexio_dev_trace_3", "group__FlexioSDKDevTraces.html#ga76dcb6c9ff47b86369b2a468f7a92c42", null ],
+    [ "flexio_dev_trace_4", "group__FlexioSDKDevTraces.html#ga48248be6fedb19de867f0f46a5b2b838", null ],
+    [ "flexio_dev_trace_5", "group__FlexioSDKDevTraces.html#ga969a2539c0ee477832f3a02c879e8df0", null ],
+    [ "flexio_dev_trace_6", "group__FlexioSDKDevTraces.html#ga384a28203e3295c3bfd0783bd73cab76", null ],
+    [ "flexio_dev_tracer_flush", "group__FlexioSDKDevTraces.html#ga27cae44460ac2d1352f903d5c90811bf", null ],
+    [ "flexio_dev_tracer_notify_host", "group__FlexioSDKDevTraces.html#ga93c73dc244293e9f6c37d8884cc37ab8", null ],
+    [ "__attribute__", "group__FlexioSDKDevTraces.html#ga0f0e5d8cb5820564204d3772855af2cc", null ],
+    [ "arg0", "flexio__dev__tracer_8h.html#af1f3c8eb11c0e6456cb2339a2fb492d2", null ],
+    [ "arg1", "flexio__dev__tracer_8h.html#a71cc3a74474a7e430b1012c8dad079a2", null ],
+    [ "arg2", "flexio__dev__tracer_8h.html#ab89de21e7be3a5d36907978ca159aca7", null ],
+    [ "arg3", "flexio__dev__tracer_8h.html#ad962860ff37819c23c4cd447247a3a0d", null ],
+    [ "arg4", "flexio__dev__tracer_8h.html#a4dd159b4d45ffbcd14e05ec55fb48384", null ],
+    [ "arg5", "flexio__dev__tracer_8h.html#a739b0455023d68932f5e2738308ac15b", null ],
+    [ "format_id", "flexio__dev__tracer_8h.html#af264cd00711bef45d40a5114b38d70c6", null ],
+    [ "g_dev_p_tracer_ctx", "group__FlexioSDKDevTraces.html#ga5086ac01dba0ddf278fb2b718be16791", null ],
+    [ "seq_number", "flexio__dev__tracer_8h.html#a00561d377128cb56285179f9bde138ec", null ],
+    [ "thread_id", "flexio__dev__tracer_8h.html#a0ce9ed003c2823aa7cd1efbec77c859d", null ],
+    [ "timestamp", "flexio__dev__tracer_8h.html#a465bef81f6478756e5443025b1f2ddfa", null ]
+];

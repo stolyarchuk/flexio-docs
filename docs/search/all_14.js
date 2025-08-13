@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['tclass_1243',['tclass',['../flexio__dev__queue__types_8h.html#ae129b2f61e6ae4973a63e299f197ed62',1,'tclass():&#160;flexio_dev_queue_types.h'],['../structflexio__dev__wqe__datagram__seg.html#adbdfd02aec757ee71ceee7016a8d6cf6',1,'flexio_dev_wqe_datagram_seg::tclass()']]],
+  ['tcp_5fdport_1244',['tcp_dport',['../structmlx5__ifc__dr__match__spec__bits.html#a3cb9ce91fbd608e63d77168c1b093807',1,'mlx5_ifc_dr_match_spec_bits']]],
+  ['tcp_5fflags_1245',['tcp_flags',['../structmlx5__ifc__dr__match__spec__bits.html#a66ad69072f7161e34227412905b36cfa',1,'mlx5_ifc_dr_match_spec_bits']]],
+  ['tcp_5fsport_1246',['tcp_sport',['../structmlx5__ifc__dr__match__spec__bits.html#a3ae382a8337e63aab4932642e5bd011a',1,'mlx5_ifc_dr_match_spec_bits']]],
+  ['td_1247',['td',['../structflexio__wq__rq__attr.html#a59a7364897ee566f759cbd7bdf5a8092',1,'flexio_wq_rq_attr']]],
+  ['thread_1248',['thread',['../structflexio__cq__attr.html#a2a1b8afe9eae8a1fa75115faaba0ffe0',1,'flexio_cq_attr']]],
+  ['thread_5fid_1249',['thread_id',['../structmsg__bin__report.html#a195d4c17cdb1ecd20436452159ec556d',1,'msg_bin_report::thread_id()'],['../structflexio__tracer__msg.html#acaf6993015f746562db8bb8237eada24',1,'flexio_tracer_msg::thread_id()'],['../flexio__dev__tracer_8h.html#a0ce9ed003c2823aa7cd1efbec77c859d',1,'thread_id():&#160;flexio_dev_tracer.h']]],
+  ['thread_5flocal_5fstorage_5fdaddr_1250',['thread_local_storage_daddr',['../structflexio__event__handler__attr.html#aa09f8652b8783ee7946c792da6220811',1,'flexio_event_handler_attr']]],
+  ['timestamp_1251',['timestamp',['../structmsg__bin__report.html#a5e31041622604b1f2c6e4b30acbe0087',1,'msg_bin_report::timestamp()'],['../structflexio__tracer__msg.html#accae87a033b0a9fc1711d8cbe9c5f4b1',1,'flexio_tracer_msg::timestamp()'],['../flexio__dev__tracer_8h.html#a465bef81f6478756e5443025b1f2ddfa',1,'timestamp():&#160;flexio_dev_tracer.h']]],
+  ['tis_1252',['tis',['../structflexio__wq__sq__attr.html#aebd8359bf143076315e4656a824a8a3a',1,'flexio_wq_sq_attr']]],
+  ['trace_5fswap_5fbuffers_1253',['TRACE_SWAP_BUFFERS',['../group__FlexioSDKDevTraces.html#gad543d7536201362efb656f6894f34371',1,'flexio_dev_tracer.h']]],
+  ['tracer_5fcheck_5floging_5flevel_1254',['TRACER_CHECK_LOGING_LEVEL',['../group__FlexioSDKDevTraces.html#ga793941ba254ffb5e1ff7789d4d6b6569',1,'flexio_dev_tracer.h']]],
+  ['tracer_5fcheck_5fswap_5fbuffer_1255',['TRACER_CHECK_SWAP_BUFFER',['../group__FlexioSDKDevTraces.html#gabbf3b497dfa98620bd8cf49df68afbff',1,'flexio_dev_tracer.h']]],
+  ['tracer_5fctx_1256',['tracer_ctx',['../structflexio__dev__process__tracer__ctx.html#aeed621729864e6f6e29fc3384cc646cc',1,'flexio_dev_process_tracer_ctx']]],
+  ['tracer_5fmode_1257',['tracer_mode',['../structflexio__msg__stream__attr.html#a0d832a547cc7e6149aaedea8a8999d05',1,'flexio_msg_stream_attr']]],
+  ['tracer_5fmsg_5fformats_1258',['tracer_msg_formats',['../structflexio__msg__stream__attr.html#ad02c7f7b03a448c36c05552217ae36ee',1,'flexio_msg_stream_attr']]],
+  ['transport_5fmode_1259',['transport_mode',['../structflexio__tracer__streams__data.html#aec8b461c204a9a32f966f9a095d7f014',1,'flexio_tracer_streams_data::transport_mode()'],['../structflexio__msg__stream__attr.html#a9498e5d47b9f0f54b0685a82c7b57075',1,'flexio_msg_stream_attr::transport_mode()']]],
+  ['transport_5ftype_1260',['transport_type',['../structflexio__qp__attr.html#acfd9e9a7b57fe5703ae209846dd1537e',1,'flexio_qp_attr']]],
+  ['transpose_1261',['transpose',['../unionflexio__dev__sqe__seg.html#a450a7e1ae9274b0e5f7380cf644d54ad',1,'flexio_dev_sqe_seg']]],
+  ['tx_5fbuff_5fidx_1262',['tx_buff_idx',['../structdt__ctx__t.html#afbc1269f1bc39dd36f312d0e9d51d33b',1,'dt_ctx_t']]],
+  ['tx_5fmatcher_1263',['tx_matcher',['../structapp__context.html#a23b3c42ab45835ea739a2d6aa0ddf32c',1,'app_context']]],
+  ['tx_5frule_5ftable_1264',['tx_rule_table',['../structapp__context.html#a7875cc7ca01be2d9f4630bf91aff83b7',1,'app_context']]],
+  ['tx_5frule_5fvport_1265',['tx_rule_vport',['../structapp__context.html#ac1bae63cbbfa53c5248931b4e96c4235',1,'app_context']]],
+  ['type_1266',['type',['../structflexio__affinity.html#a8aa7dd0a9ee01fbcdf385a37f59b1a7d',1,'flexio_affinity::type()'],['../structflexio__dev__eqe.html#a81e01ab944658db695c720c2ef512519',1,'flexio_dev_eqe::type()'],['../flexio__dev__queue__types_8h.html#a1d127017fb298b889f4ba24752d08b8e',1,'type():&#160;flexio_dev_queue_types.h']]]
+];
